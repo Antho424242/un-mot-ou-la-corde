@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="defaut.css">
+    <title>Un mot ou la corde</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+    <nav class="menu">
+    <div class="logo">
+        <img src="images/logodusite.png" alt="un mot ou la corde">
+    </div>
+    <div class="nomdusite">Un mot ou la corde !</div>
+    </nav>
+    <div class="container1">
+        <div class="introduction">
+        <p><b>Un mot mystère, des lettres à deviner… et une petite pression qui monte à chaque erreur 😏</b>
+            Bienvenue dans le jeu du pendu, un classique aussi simple qu’addictif, où ton sens de la déduction sera mis à rude épreuve. Chaque tentative te rapproche de la solution… ou du verdict final.
+        </p>
+        <p>Le principe est simple : trouver le mot caché avant que le dessin ne soit complet. Mais attention, ici, chaque erreur compte. Tu n’as que 6 chances pour réussir… après ça, la partie est terminée.
+        </p>
+        <p>
+        <b>Alors, prêt à jouer avec les mots… et avec le risque ?</b>
+        </p>
+        </div>
+    </div>
+    <div class="container2">
+        <div class="pendu">
+            <img id="imagePendu" src="images/pendu1.png" alt="le pendu">
+        </div>
+        <div id="motAffiche"></div>
+        <div class="conteneurlettre">
+            <div class="clavier">
+                <button class="touche">A</button>
+                <button class="touche">B</button>
+                <button class="touche">C</button>
+                <button class="touche">D</button>
+                <button class="touche">E</button>
+                <button class="touche">F</button>
+                <button class="touche">G</button>
+            
+                <button class="touche">H</button>
+                <button class="touche">I</button>
+                <button class="touche">J</button>
+                <button class="touche">K</button>
+                <button class="touche">L</button>
+                <button class="touche">M</button>
+                <button class="touche">N</button>
+            
+                <button class="touche">O</button>
+                <button class="touche">P</button>
+                <button class="touche">Q</button>
+                <button class="touche">R</button>
+                <button class="touche">S</button>
+                <button class="touche">T</button>
+                <button class="touche">U</button>
+            
+                <button class="touche">V</button>
+                <button class="touche">W</button>
+                <button class="touche">X</button>
+                <button class="touche">Y</button>
+                <button class="touche">Z</button>
+              </div>
+        </div>
+      <div class="deuxboutons">
+        <button id="btnRejouer">Rejouer</button>
+        <a href="reglesdujeu.html" class="btnregles">Je découvre les règles</a>
+      </div>
+    </div>
+    <div class="footer">
+        <p>🎯 Teste ton vocabulaire !</p>
+        <div class="footercentre">
+            <img src="images/logofooter.png" alt="logo du site">
+        </div>
+        <p>© 2026 - Tous droits réservés</p>
+    </div>
+    <div id="fenetreFin" class="modal-cachee">
+        <div class="modal-contenu">
+            <div id="iconeFin" class="icone-fin">🏆</div>
+            <h2 id="titreFin">Bravo !</h2>
+            <p id="texteFin">Tu as gagné la partie.</p>
+    
+            <div class="bloc-mot-fin">
+                <p>Le mot était</p>
+                <h3 id="motFin">ANANAS</h3>
+            </div>
+            <button id="btnRejouerModal">Rejouer maintenant</button>
+        </div>
+    </div>
+<script src="exemple.js"></script>
+</body>
+</html>
